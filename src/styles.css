@@ -874,7 +874,7 @@ html, body { background: #f7f3ea; }
   position: absolute !important;
   left: 50% !important;
   right: auto !important;
-  bottom: max(24px, calc(env(safe-area-inset-bottom) + 18px)) !important;
+  bottom: max(8px, calc(env(safe-area-inset-bottom) + 6px)) !important;
   width: max-content !important;
   max-width: 92vw !important;
   padding: 0 !important;
